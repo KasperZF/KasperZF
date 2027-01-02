@@ -39,5 +39,5 @@
 </p>
 
 <!-- profile-date:start -->
-<p align="center"><sub>Dernière mise à jour : 1 janvier 2027</sub></p>
+<p align="center"><sub>Dernière mise à jour : 2 janvier 2027</sub></p>
 <!-- profile-date:end -->
